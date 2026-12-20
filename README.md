@@ -1,15 +1,25 @@
 # Smart Android Unit
 
-Slim Self-Mode-only fork of **Open Headunit**
-(https://github.com/andreknieriem/open-headunit) for running Android
-Auto full-screen on the phone itself. Battery/performance first: no
-boot autostart, no wake locks or background work when closed, exit
-reminder + shortcut to stop the Android Auto headunit server.
+Android Auto full-screen on the phone itself, Self Mode only.
 
-> Status: delivered APK untested on the target phone until the owner
-> reports back. Debug from the exact on-screen error.
+> **For a car with no built-in Android Auto screen.** Slim Self-Mode-only fork, battery and performance first, no background work when closed.
+
+## Download
+
+Download **Smart-Android-Unit.apk** from the **Releases** page of this repository. Check the SHA-256 in `SHA256SUMS.txt` before installing. Sideloaded APK, not on Google Play unless stated otherwise.
+
+## Screenshots
+
+![Smart Android Unit icon](screenshots/icon.png)
+
+App icon. Device screenshots to be added.
+
+## Privacy
+
+No boot autostart, wake locks or background work when closed. AGPL-3.0 fork, not an official Google app.
 
 ## Features
+
 
 - Android Auto full-screen on the phone itself, Self Mode only
 - Made for a car with no built-in Android Auto screen
@@ -20,6 +30,7 @@ reminder + shortcut to stop the Android Auto headunit server.
 - Battery and performance first while driving
 
 ## Why choose Smart Android Unit?
+
 
 Compared with Headunit Revived / Open Headunit, this fork keeps
 only the Self Mode job and removes extra modes and permissions that
@@ -38,6 +49,7 @@ use; the exit reminder helps with that.
 
 ## Licence and attribution
 
+
 Open Headunit is licensed under **AGPL-3.0**. This fork must keep
 the AGPL-3.0 licence text, upstream copyright/attribution notices
 (including the original headunit project by Michael Reid) and
@@ -45,6 +57,7 @@ corresponding source availability when published. See `LICENSE`
 and `THIRD-PARTY-NOTICES.md`.
 
 ## Source
+
 
 The full fork source is in this repository, with the upstream
 README preserved as `README-UPSTREAM.md` and build notes in
@@ -54,6 +67,7 @@ release APK, create your own keystore and `key.properties` locally
 and never commit them.
 
 ## Release APK
+
 
 `Smart-Android-Unit.apk` (19418557 bytes)
 SHA-256 `31840029fc6aff93a41cd621b66914c2fc6b38a2e16c7210e908ad5ae6e3630c` (see `SHA256SUMS.txt`).
